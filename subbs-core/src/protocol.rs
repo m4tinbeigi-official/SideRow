@@ -46,6 +46,37 @@ async fn execute(id: &str, r: Value, stop: Arc<AtomicBool>) -> Result<Value, Fai
             let request: timing::Request = serde_json::from_value(r["align"].clone())?;
             Ok(json!(timing::align_file(path, &request, ffprobe)?))
         }
+        "alignAudio" => {
+            let path = Path::new(r["path"].as_str().ok_or("Missing path")?);
+            let video = Path::new(r["video"].as_str().ok_or("Missing video")?);
+            let ffmpeg = Path::new(r["binaries"]["ffmpeg"].as_str().ok_or("Missing ffmpeg")?);
+            let audio_index = r["audioIndex"].as_u64().map(|v| v as usize);
+            let target_cues = timing::cues::read(path)?;
+            let pcm = timing::vad::extract_pcm_s16le(
+                ffmpeg,
+                video,
+                timing::vad::DEFAULT_SAMPLE_RATE,
+                audio_index,
+            )?;
+            let outcome = match timing::vad::align_with_audio_pcm(
+                &pcm,
+                &target_cues,
+                timing::vad::VadConfig::default(),
+            ) {
+                Ok(alignment) => timing::Outcome::Aligned {
+                    alignment,
+                    reference: timing::Reference {
+                        path: Some(video.to_path_buf()),
+                        index: audio_index,
+                        language: String::new(),
+                        name: "Audio track (VAD)".to_owned(),
+                    },
+                },
+                Err(timing::align::Refusal::NoMatch) => timing::Outcome::NoMatch,
+                Err(timing::align::Refusal::TooShort) => timing::Outcome::TooShort,
+            };
+            Ok(json!(outcome))
+        }
         "plan" | "mux" => {
             let mut job: MuxJobSpec = serde_json::from_value(r["job"].clone())?;
             job.id = id.into();

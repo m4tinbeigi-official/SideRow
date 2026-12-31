@@ -5,6 +5,7 @@
 pub mod align;
 pub mod cues;
 pub mod matroska;
+pub mod vad;
 
 use crate::muxer_core::configure_no_window_std;
 use align::{Alignment, Refusal};
