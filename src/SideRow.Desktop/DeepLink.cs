@@ -74,6 +74,31 @@ internal static class DeepLink
         return code;
     }
 
+    internal static string? BuildJoinUri(string? roomCode)
+    {
+        var code = SanitizeRoomCode(roomCode);
+        if (code == null) return null;
+        return $"{Scheme}://join?code={Uri.EscapeDataString(code)}";
+    }
+
+    internal static string? BuildPlayUri(string? rawUrl, string? title = null, string? roomCode = null)
+    {
+        if (!UrlPlayback.TryNormalizeUrl(rawUrl, out _, out var normalized, out _))
+            return null;
+
+        var parts = new List<string> { $"url={Uri.EscapeDataString(normalized)}" };
+        var cleanTitle = RoomPlaylistManager.SanitizeTitle(title ?? "");
+        if (cleanTitle.Length > 0)
+            parts.Add($"title={Uri.EscapeDataString(cleanTitle)}");
+
+        var code = SanitizeRoomCode(roomCode);
+        if (code != null)
+            parts.Add($"room={Uri.EscapeDataString(code)}");
+
+        var uri = $"{Scheme}://play?{string.Join('&', parts)}";
+        return uri.Length <= MaxRawLength ? uri : null;
+    }
+
     private static bool TryParseProtocolUri(Uri uri, out DeepLinkRequest? request)
     {
         request = null;

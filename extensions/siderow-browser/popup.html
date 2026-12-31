@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SideRow Launcher</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>SideRow</h1>
+      <p class="subtitle">Watch Together Launcher</p>
+    </header>
+
+    <section class="group">
+      <div class="label">Active Page</div>
+      <div id="tabUrl" class="code" aria-live="polite">Checking current tab…</div>
+      <button id="openBtn" class="primary" type="button" disabled>Open in SideRow</button>
+    </section>
+
+    <section class="group divider">
+      <label class="label" for="roomCode">Join Room Code</label>
+      <input id="roomCode" type="text" maxlength="2048" placeholder="XXXX-XXXX-XXXX or SR1-…" autocomplete="off" />
+      <div class="row">
+        <button id="joinBtn" type="button">Join Room</button>
+        <button id="playWithRoomBtn" type="button" disabled>Open with Room</button>
+      </div>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
