@@ -66,6 +66,17 @@ internal sealed class LanRemoteServer : IDisposable
         }
     }
 
+    public static bool IsAllowedPostOrigin(string? origin, string? host, string? secFetchSite)
+    {
+        if (string.Equals(secFetchSite?.Trim(), "cross-site", StringComparison.OrdinalIgnoreCase))
+            return false;
+        if (string.IsNullOrWhiteSpace(origin))
+            return true;
+        if (!Uri.TryCreate(origin.Trim(), UriKind.Absolute, out var originUri) || string.IsNullOrWhiteSpace(host))
+            return false;
+        return string.Equals(originUri.Authority, host.Trim(), StringComparison.OrdinalIgnoreCase);
+    }
+
     public void Start(int port = DefaultPort, bool loopbackOnly = false)
     {
         if (IsRunning) return;
@@ -73,7 +84,18 @@ internal sealed class LanRemoteServer : IDisposable
         var prefix = loopbackOnly ? $"http://127.0.0.1:{port}/" : $"http://+:{port}/";
         listener = new HttpListener();
         listener.Prefixes.Add(prefix);
-        listener.Start();
+        try
+        {
+            listener.Start();
+        }
+        catch (HttpListenerException ex) when (!loopbackOnly && ex.ErrorCode == 5)
+        {
+            listener.Close();
+            listener = null;
+            throw new InvalidOperationException(
+                $"Cannot bind LAN remote listener on {prefix}. On Windows, reserve the URL ACL or bind loopback-only.",
+                ex);
+        }
         cts = new CancellationTokenSource();
         _ = AcceptLoopAsync(listener, cts.Token);
     }
@@ -104,16 +126,20 @@ internal sealed class LanRemoteServer : IDisposable
             res.Headers["Cache-Control"] = "no-store";
             res.Headers["X-Content-Type-Options"] = "nosniff";
 
-            var queryToken = req.QueryString["t"];
             var headerToken = req.Headers["X-SideRow-Token"];
-            if (!VerifyToken(queryToken) && !VerifyToken(headerToken))
+            var isRootGet = req.HttpMethod == "GET" && req.Url?.AbsolutePath == "/";
+            var isCmdPost = req.HttpMethod == "POST" && req.Url?.AbsolutePath == "/cmd";
+            var authorized = isRootGet
+                ? VerifyToken(headerToken) || VerifyToken(req.QueryString["t"])
+                : VerifyToken(headerToken);
+            if (!authorized)
             {
                 res.StatusCode = (int)HttpStatusCode.Unauthorized;
                 res.Close();
                 return;
             }
 
-            if (req.HttpMethod == "GET" && req.Url?.AbsolutePath == "/")
+            if (isRootGet)
             {
                 var body = Encoding.UTF8.GetBytes(BuildRemoteHtml(Token));
                 res.ContentType = "text/html; charset=utf-8";
@@ -123,8 +149,14 @@ internal sealed class LanRemoteServer : IDisposable
                 return;
             }
 
-            if (req.HttpMethod == "POST" && req.Url?.AbsolutePath == "/cmd")
+            if (isCmdPost)
             {
+                if (!IsAllowedPostOrigin(req.Headers["Origin"], req.Headers["Host"], req.Headers["Sec-Fetch-Site"]))
+                {
+                    res.StatusCode = (int)HttpStatusCode.Forbidden;
+                    res.Close();
+                    return;
+                }
                 var action = req.QueryString["action"];
                 if (!TryParseCommand(action, out var command))
                 {
