@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "ఈ వెర్షన్ SideRow తనిఖీలలో పాస్ కాలేదు. తర్వాత మళ్ళీ ప్రయత్నించండి.",
     "tools.errorPair": "ffmpeg, ffprobe ఒకే వెర్షన్ అయి ఉండాలి.",
     "tools.errorFormats": "ఈ FFmpeg వెర్షన్‌లో MP4, MKV లేదా సబ్‌టైటిల్స్‌కు మద్దతు లేదు.",
-    "tools.errorRun": "SideRow ఈ ఫోల్డర్ నుండి FFmpegను అమలు చేయలేకపోయింది."
+    "tools.errorRun": "SideRow ఈ ఫోల్డర్ నుండి FFmpegను అమలు చేయలేకపోయింది.",
+    "room.copyInviteLink": "లింక్ కాపీ చేయండి",
+    "room.copyInviteLinkTip": "క్లిక్ చేయగల siderow:// ఆహ్వాన లింక్ కాపీ చేయండి",
+    "room.inviteLinkCopied": "ఆహ్వాన లింక్ కాపీ చేయబడింది."
   }
 }

@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "SideRow — Watch Together Launcher",
+  "version": "1.0.0",
+  "description": "Open web video links or join Watch Together rooms directly in SideRow using siderow:// deep links.",
+  "permissions": ["activeTab", "contextMenus"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open in SideRow",
+    "default_popup": "popup.html"
+  }
+}

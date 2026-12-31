@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "The release did not pass SideRow's checks. Try again later.",
     "tools.errorPair": "ffmpeg and ffprobe must be the same version.",
     "tools.errorFormats": "This version of FFmpeg lacks support for MP4, MKV or subtitles.",
-    "tools.errorRun": "SideRow could not run FFmpeg from this folder."
+    "tools.errorRun": "SideRow could not run FFmpeg from this folder.",
+    "room.copyInviteLink": "Copy link",
+    "room.copyInviteLinkTip": "Copy clickable siderow:// room invite link",
+    "room.inviteLinkCopied": "Invite link copied."
   }
 }

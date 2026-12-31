@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "Hindi pumasa ang release na ito sa mga pagsusuri ng SideRow. Subukan ulit mamaya.",
     "tools.errorPair": "Dapat iisa ang bersyon ng ffmpeg at ffprobe.",
     "tools.errorFormats": "Kulang ang bersyong ito ng FFmpeg ng suporta sa MP4, MKV o subtitle.",
-    "tools.errorRun": "Hindi mapatakbo ng SideRow ang FFmpeg mula sa folder na ito."
+    "tools.errorRun": "Hindi mapatakbo ng SideRow ang FFmpeg mula sa folder na ito.",
+    "room.copyInviteLink": "Kopyahin ang link",
+    "room.copyInviteLinkTip": "Kopyahin ang siderow:// invite link",
+    "room.inviteLinkCopied": "Nakopya ang invite link."
   }
 }

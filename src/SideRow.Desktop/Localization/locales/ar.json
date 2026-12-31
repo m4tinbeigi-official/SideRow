@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "لم يجتز هذا الإصدار فحوصات SideRow. حاول مرة أخرى لاحقًا.",
     "tools.errorPair": "يجب أن يكون ffmpeg و ffprobe من الإصدار نفسه.",
     "tools.errorFormats": "ينقص إصدار FFmpeg هذا دعم MP4 أو MKV أو الترجمة.",
-    "tools.errorRun": "تعذر على SideRow تشغيل FFmpeg من هذا المجلد."
+    "tools.errorRun": "تعذر على SideRow تشغيل FFmpeg من هذا المجلد.",
+    "room.copyInviteLink": "نسخ الرابط",
+    "room.copyInviteLinkTip": "نسخ رابط دعوة siderow:// القابل للنقر",
+    "room.inviteLinkCopied": "تم نسخ رابط الدعوة."
   }
 }

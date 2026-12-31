@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "Diese Version hat die Prüfungen von SideRow nicht bestanden. Versuche es später erneut.",
     "tools.errorPair": "ffmpeg und ffprobe müssen dieselbe Version haben.",
     "tools.errorFormats": "Dieser FFmpeg-Version fehlt die Unterstützung für MP4, MKV oder Untertitel.",
-    "tools.errorRun": "SideRow konnte FFmpeg aus diesem Ordner nicht ausführen."
+    "tools.errorRun": "SideRow konnte FFmpeg aus diesem Ordner nicht ausführen.",
+    "room.copyInviteLink": "Link kopieren",
+    "room.copyInviteLinkTip": "Anklickbaren siderow://-Einladungslink kopieren",
+    "room.inviteLinkCopied": "Einladungslink kopiert."
   }
 }
