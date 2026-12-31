@@ -107,6 +107,18 @@ public partial class MainWindow
             }
             catch { RoomHelp.Text = T("room.inviteManualCopy"); }
         };
+        CopyInviteLinkButton.Click += async (_, _) =>
+        {
+            if (Clipboard == null) return;
+            var link = DeepLink.BuildJoinUri(InviteBox.Text);
+            if (string.IsNullOrEmpty(link)) return;
+            try
+            {
+                await Clipboard.SetTextAsync(link);
+                RoomHelp.Text = T("room.inviteLinkCopied");
+            }
+            catch { RoomHelp.Text = T("room.inviteManualCopy"); }
+        };
         pulse.Tick += (_, _) => Pulse();
     }
 
@@ -277,7 +289,7 @@ public partial class MainWindow
         RoomStatus.Text = Localization.Loc.Instance["room.privateRoom"];
         InviteBox.Text = "";
         InviteBox.IsReadOnly = LeaveRoomButton.IsVisible =
-            CopyInviteButton.IsVisible = AcceptButton.IsVisible = false;
+            CopyInviteButton.IsVisible = CopyInviteLinkButton.IsVisible = AcceptButton.IsVisible = false;
         SyncRoomPromptActions();
         JoinRoomButton.IsVisible = HostSection.IsVisible = NameSection.IsVisible = true;
         closedInRoom = "";
@@ -355,7 +367,7 @@ public partial class MainWindow
                 if (roomLocal || string.IsNullOrEmpty(activeShortCode))
                 {
                     InviteBox.Text = text;
-                    CopyInviteButton.IsVisible = true;
+                    CopyInviteButton.IsVisible = CopyInviteLinkButton.IsVisible = true;
                 }
                 RefreshSecurityControlsUi();
                 if (epoch == "")
@@ -370,7 +382,7 @@ public partial class MainWindow
                 if (!roomLocal && !string.IsNullOrEmpty(text))
                 {
                     InviteBox.Text = text;
-                    CopyInviteButton.IsVisible = true;
+                    CopyInviteButton.IsVisible = CopyInviteLinkButton.IsVisible = true;
                     CopyInviteButton.Content = Localization.Loc.Instance["room.copyCode"];
                 }
                 RefreshSecurityControlsUi();
@@ -446,7 +458,7 @@ public partial class MainWindow
                 clock = new();
                 lastHeard = clockFrom = Now;
                 resync = false;
-                CopyInviteButton.IsVisible=host;
+                CopyInviteButton.IsVisible = CopyInviteLinkButton.IsVisible = host;
                 RoomChatPanel.IsVisible = true;
                 UpdateReadyCheckUi();
                 UpdateShareSubtitleUi();

@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "ही आवृत्ती SideRow च्या तपासणीत उत्तीर्ण झाली नाही. नंतर पुन्हा प्रयत्न करा.",
     "tools.errorPair": "ffmpeg आणि ffprobe एकाच आवृत्तीचे असावेत.",
     "tools.errorFormats": "FFmpeg च्या या आवृत्तीत MP4, MKV किंवा सबटायटल्सचा सपोर्ट नाही.",
-    "tools.errorRun": "SideRow ला या फोल्डरमधून FFmpeg चालवता आले नाही."
+    "tools.errorRun": "SideRow ला या फोल्डरमधून FFmpeg चालवता आले नाही.",
+    "room.copyInviteLink": "लिंक कॉपी करा",
+    "room.copyInviteLinkTip": "क्लिक करण्यायोग्य siderow:// आमंत्रण लिंक कॉपी करा",
+    "room.inviteLinkCopied": "आमंत्रण लिंक कॉपी केली."
   }
 }

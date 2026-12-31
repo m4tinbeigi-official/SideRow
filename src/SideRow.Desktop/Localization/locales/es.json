@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "Esta versión no superó las comprobaciones de SideRow. Inténtalo más tarde.",
     "tools.errorPair": "ffmpeg y ffprobe deben ser de la misma versión.",
     "tools.errorFormats": "A esta versión de FFmpeg le falta compatibilidad con MP4, MKV o subtítulos.",
-    "tools.errorRun": "SideRow no pudo ejecutar FFmpeg desde esta carpeta."
+    "tools.errorRun": "SideRow no pudo ejecutar FFmpeg desde esta carpeta.",
+    "room.copyInviteLink": "Copiar enlace",
+    "room.copyInviteLinkTip": "Copiar enlace de invitación siderow://",
+    "room.inviteLinkCopied": "Enlace de invitación copiado."
   }
 }

@@ -743,6 +743,7 @@
                         </Grid>
                         <WrapPanel x:Name="RoomButtons">
                             <Button x:Name="CopyInviteButton" Content="{loc:T room.copyCode}" ToolTip.Tip="{loc:T room.copyCodeTip}" IsVisible="False" Margin="0,0,5,5"/>
+                            <Button x:Name="CopyInviteLinkButton" Content="{loc:T room.copyInviteLink}" ToolTip.Tip="{loc:T room.copyInviteLinkTip}" IsVisible="False" Margin="0,0,5,5"/>
                             <Button x:Name="RotateCodeButton" Content="{loc:T room.rotateCode}" ToolTip.Tip="{loc:T room.rotateCodeTip}" IsVisible="False" Margin="0,0,5,5"/>
                             <Button x:Name="LockRoomButton" Content="{loc:T room.lockRoom}" ToolTip.Tip="{loc:T room.lockRoomTip}" IsVisible="False" Margin="0,0,5,5"/>
                             <Button x:Name="SyncButton" Content="{loc:T room.syncNow}" ToolTip.Tip="{loc:T room.syncNowTip}" IsVisible="False" Margin="0,0,5,5"/>

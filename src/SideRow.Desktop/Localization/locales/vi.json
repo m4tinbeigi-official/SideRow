@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "Bản phát hành này không vượt qua các bước kiểm tra của SideRow. Hãy thử lại sau.",
     "tools.errorPair": "ffmpeg và ffprobe phải cùng phiên bản.",
     "tools.errorFormats": "Phiên bản FFmpeg này không hỗ trợ MP4, MKV hoặc phụ đề.",
-    "tools.errorRun": "SideRow không thể chạy FFmpeg từ thư mục này."
+    "tools.errorRun": "SideRow không thể chạy FFmpeg từ thư mục này.",
+    "room.copyInviteLink": "Sao chép liên kết",
+    "room.copyInviteLinkTip": "Sao chép liên kết mời siderow://",
+    "room.inviteLinkCopied": "Đã sao chép liên kết mời."
   }
 }

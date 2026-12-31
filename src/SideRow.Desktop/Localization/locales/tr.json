@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "Bu sürüm SideRow’un denetimlerinden geçmedi. Daha sonra yeniden deneyin.",
     "tools.errorPair": "ffmpeg ve ffprobe aynı sürüm olmalı.",
     "tools.errorFormats": "Bu FFmpeg sürümünde MP4, MKV veya altyazı desteği eksik.",
-    "tools.errorRun": "SideRow bu klasördeki FFmpeg’i çalıştıramadı."
+    "tools.errorRun": "SideRow bu klasördeki FFmpeg’i çalıştıramadı.",
+    "room.copyInviteLink": "Bağlantıyı kopyala",
+    "room.copyInviteLinkTip": "Tıklanabilir siderow:// davet bağlantısını kopyala",
+    "room.inviteLinkCopied": "Davet bağlantısı kopyalandı."
   }
 }

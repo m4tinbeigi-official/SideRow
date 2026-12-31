@@ -1250,6 +1250,9 @@
     "tools.errorRelease": "Эта версия не прошла проверку SideRow. Попробуйте позже.",
     "tools.errorPair": "ffmpeg и ffprobe должны быть одной версии.",
     "tools.errorFormats": "В этой версии FFmpeg нет поддержки MP4, MKV или субтитров.",
-    "tools.errorRun": "SideRow не удалось запустить FFmpeg из этой папки."
+    "tools.errorRun": "SideRow не удалось запустить FFmpeg из этой папки.",
+    "room.copyInviteLink": "Копировать ссылку",
+    "room.copyInviteLinkTip": "Копировать ссылку-приглашение siderow://",
+    "room.inviteLinkCopied": "Ссылка-приглашение скопирована."
   }
 }
