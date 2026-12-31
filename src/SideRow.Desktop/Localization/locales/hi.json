@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "यह संस्करण SideRow की जांच में पास नहीं हुआ। बाद में फिर से प्रयास करें।",
     "tools.errorPair": "ffmpeg और ffprobe एक ही संस्करण के होने चाहिए।",
     "tools.errorFormats": "FFmpeg के इस संस्करण में MP4, MKV या सबटाइटल का समर्थन नहीं है।",
-    "tools.errorRun": "SideRow इस फ़ोल्डर से FFmpeg नहीं चला सका।"
+    "tools.errorRun": "SideRow इस फ़ोल्डर से FFmpeg नहीं चला सका।",
+    "room.intermission": "मध्यांतर",
+    "room.intermissionResume": "अभी फिर से शुरू करें",
+    "room.intermissionExtend": "+1 मि",
+    "room.intermissionStarted": "मध्यांतर शुरू हुआ",
+    "commands.startIntermission": "5 मिनट का मध्यांतर शुरू करें",
+    "commands.cancelIntermission": "मध्यांतर रद्द करें"
   }
 }

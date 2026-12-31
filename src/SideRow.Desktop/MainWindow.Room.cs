@@ -39,6 +39,7 @@ public partial class MainWindow
         SetupDisplayName();
         SetupRoomChat();
         SetupReadyCheck();
+        SetupIntermission();
         SetupSubtitleSharing();
         RoomButton.Click += (_, _) => {if(Inspector.IsVisible && Pages.SelectedIndex==0) ToggleInspector(); else ShowInspector(0);};
         LandingRoom.Click+=(_,_)=>ShowInspector(0);
@@ -270,6 +271,7 @@ public partial class MainWindow
         RefreshPlaylistUi();
         RefreshReactionStripVisibility();
         ResetReadyCheckState(broadcastCancel: false);
+        ResetIntermissionState();
         subtitleTransferActive = false;
         manualOffsetExpanded = false;
         UpdateShareSubtitleUi();
@@ -686,6 +688,7 @@ public partial class MainWindow
         if(f.Type=="playlist_op") { HandlePlaylistOp(f); return; }
         if(f.Type=="url_load") { HandleUrlLoadFrame(f); return; }
         if(f.Type is "ready_check" or "ready_reply" or "ready_state") { HandleReadyCheckFrame(f); return; }
+        if(f.Type=="intermission") { HandleIntermissionFrame(f); return; }
         if(HandleTools(f)) return;
         if(!ready || !BothReady || (!timelineOnly && f.Hash!=(sender?.Media?.Hash??remoteHash)) || host && !timelineOnly && !Matched(sender!) || f.Position>Math.Max(Duration,remoteDuration)+500) return;
         if(!host && f.Type is "state" or "beat")

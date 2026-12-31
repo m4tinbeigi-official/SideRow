@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "Эта версия не прошла проверку SideRow. Попробуйте позже.",
     "tools.errorPair": "ffmpeg и ffprobe должны быть одной версии.",
     "tools.errorFormats": "В этой версии FFmpeg нет поддержки MP4, MKV или субтитров.",
-    "tools.errorRun": "SideRow не удалось запустить FFmpeg из этой папки."
+    "tools.errorRun": "SideRow не удалось запустить FFmpeg из этой папки.",
+    "room.intermission": "Перерыв",
+    "room.intermissionResume": "Продолжить",
+    "room.intermissionExtend": "+1 мин",
+    "room.intermissionStarted": "Перерыв начат",
+    "commands.startIntermission": "Начать перерыв 5 мин",
+    "commands.cancelIntermission": "Отменить перерыв"
   }
 }

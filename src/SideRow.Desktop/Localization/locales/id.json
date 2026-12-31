@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "Rilis ini tidak lolos pemeriksaan SideRow. Coba lagi nanti.",
     "tools.errorPair": "ffmpeg dan ffprobe harus dari versi yang sama.",
     "tools.errorFormats": "Versi FFmpeg ini tidak mendukung MP4, MKV, atau subtitle.",
-    "tools.errorRun": "SideRow tidak bisa menjalankan FFmpeg dari folder ini."
+    "tools.errorRun": "SideRow tidak bisa menjalankan FFmpeg dari folder ini.",
+    "room.intermission": "Jeda istirahat",
+    "room.intermissionResume": "Lanjutkan sekarang",
+    "room.intermissionExtend": "+1 mnt",
+    "room.intermissionStarted": "Jeda istirahat dimulai",
+    "commands.startIntermission": "Mulai jeda 5 menit",
+    "commands.cancelIntermission": "Batalkan jeda istirahat"
   }
 }

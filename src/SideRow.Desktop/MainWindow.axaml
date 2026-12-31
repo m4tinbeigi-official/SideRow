@@ -373,6 +373,16 @@
             </StackPanel>
           </Grid>
         </Border>
+        <Border x:Name="IntermissionBanner" IsVisible="False" Background="#1C1C20" BorderBrush="#66E59A38" BorderThickness="0,0,0,1" Padding="14,7">
+          <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="12">
+            <TextBlock x:Name="IntermissionCountdownText" FontWeight="SemiBold" Foreground="#F0C88A" VerticalAlignment="Center"/>
+            <TextBlock Grid.Column="1" Text="{loc:T room.intermission}" VerticalAlignment="Center" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+            <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+              <Button x:Name="IntermissionResumeButton" Content="{loc:T room.intermissionResume}" Classes="primary" Focusable="False"/>
+              <Button x:Name="IntermissionExtendButton" Content="{loc:T room.intermissionExtend}" Classes="ghost" Focusable="False"/>
+            </StackPanel>
+          </Grid>
+        </Border>
       </StackPanel>
       <Grid Grid.Row="2" ColumnDefinitions="*,Auto">
         <Grid x:Name="PlayerFocus" Focusable="True" FocusAdorner="{x:Null}" Background="#0B0B0D">

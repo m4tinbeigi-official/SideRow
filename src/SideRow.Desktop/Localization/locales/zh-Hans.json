@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "此版本未通过 SideRow 的检查。请稍后重试。",
     "tools.errorPair": "ffmpeg 和 ffprobe 必须是同一版本。",
     "tools.errorFormats": "此版本的 FFmpeg 不支持 MP4、MKV 或字幕。",
-    "tools.errorRun": "SideRow 无法运行此文件夹中的 FFmpeg。"
+    "tools.errorRun": "SideRow 无法运行此文件夹中的 FFmpeg。",
+    "room.intermission": "中场休息",
+    "room.intermissionResume": "立即继续",
+    "room.intermissionExtend": "+1 分钟",
+    "room.intermissionStarted": "已开始中场休息",
+    "commands.startIntermission": "开始 5 分钟中场休息",
+    "commands.cancelIntermission": "结束中场休息"
   }
 }

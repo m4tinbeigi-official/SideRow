@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "لم يجتز هذا الإصدار فحوصات SideRow. حاول مرة أخرى لاحقًا.",
     "tools.errorPair": "يجب أن يكون ffmpeg و ffprobe من الإصدار نفسه.",
     "tools.errorFormats": "ينقص إصدار FFmpeg هذا دعم MP4 أو MKV أو الترجمة.",
-    "tools.errorRun": "تعذر على SideRow تشغيل FFmpeg من هذا المجلد."
+    "tools.errorRun": "تعذر على SideRow تشغيل FFmpeg من هذا المجلد.",
+    "room.intermission": "استراحة",
+    "room.intermissionResume": "استئناف الآن",
+    "room.intermissionExtend": "+1 د",
+    "room.intermissionStarted": "بدأت الاستراحة",
+    "commands.startIntermission": "بدء استراحة 5 دقائق",
+    "commands.cancelIntermission": "إلغاء الاستراحة"
   }
 }

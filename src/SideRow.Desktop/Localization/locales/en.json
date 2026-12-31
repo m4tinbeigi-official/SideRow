@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "The release did not pass SideRow's checks. Try again later.",
     "tools.errorPair": "ffmpeg and ffprobe must be the same version.",
     "tools.errorFormats": "This version of FFmpeg lacks support for MP4, MKV or subtitles.",
-    "tools.errorRun": "SideRow could not run FFmpeg from this folder."
+    "tools.errorRun": "SideRow could not run FFmpeg from this folder.",
+    "room.intermission": "Intermission",
+    "room.intermissionResume": "Resume now",
+    "room.intermissionExtend": "+1 min",
+    "room.intermissionStarted": "Intermission started",
+    "commands.startIntermission": "Start 5-min intermission",
+    "commands.cancelIntermission": "Cancel intermission"
   }
 }
