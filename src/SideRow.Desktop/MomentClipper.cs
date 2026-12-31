@@ -60,7 +60,7 @@ internal static class MomentClipper
 
         var subFilter = string.IsNullOrWhiteSpace(subtitlePath)
             ? ""
-            : $",subtitles='{EscapeFilterPath(subtitlePath)}'";
+            : $",subtitles=filename={EscapeFilterPath(subtitlePath)}";
 
         if (format == MomentClipFormat.Gif)
         {
@@ -103,8 +103,22 @@ internal static class MomentClipper
         return [.. args];
     }
 
-    public static string EscapeFilterPath(string path) =>
-        path.Replace("\\", "/", StringComparison.Ordinal)
+    public static string EscapeFilterPath(string path)
+    {
+        if (path.IndexOfAny(['\0', '\r', '\n']) >= 0)
+            throw new ArgumentException("Subtitle path cannot contain control characters.", nameof(path));
+
+        // Escape both FFmpeg filter option syntax (:, ') and filtergraph syntax (\, ', :, ,, ;, [, ]).
+        var normalized = path.Replace("\\", "/", StringComparison.Ordinal)
             .Replace(":", "\\:", StringComparison.Ordinal)
             .Replace("'", "\\'", StringComparison.Ordinal);
+        return normalized
+            .Replace("\\", "\\\\", StringComparison.Ordinal)
+            .Replace("'", "\\'", StringComparison.Ordinal)
+            .Replace(":", "\\:", StringComparison.Ordinal)
+            .Replace(",", "\\,", StringComparison.Ordinal)
+            .Replace(";", "\\;", StringComparison.Ordinal)
+            .Replace("[", "\\[", StringComparison.Ordinal)
+            .Replace("]", "\\]", StringComparison.Ordinal);
+    }
 }

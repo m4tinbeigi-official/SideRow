@@ -24,8 +24,10 @@ public class MomentClipperTests
         Assert.Contains("-an", gifArgs);
         Assert.Contains(gifArgs, a => a.Contains("palettegen"));
 
-        var mp4Args = MomentClipper.BuildFfmpegArgs("/m.mkv", "/out.mp4", new(10_000, 10_000), MomentClipFormat.Mp4, "/sub's:1.srt");
+        var mp4Args = MomentClipper.BuildFfmpegArgs("/m.mkv", "/out.mp4", new(10_000, 10_000), MomentClipFormat.Mp4, "/sub's:1,[test];x.srt");
         Assert.Contains("+faststart", mp4Args);
-        Assert.Contains(mp4Args, a => a.Contains("subtitles='/sub\\'s\\:1.srt'"));
+        Assert.Contains(mp4Args, a => a == @"subtitles=filename=/sub\\\'s\\\:1\,\[test\]\;x.srt");
+        Assert.Throws<ArgumentException>(() => MomentClipper.EscapeFilterPath("/sub\n.srt"));
+        Assert.Throws<ArgumentException>(() => MomentClipper.EscapeFilterPath("/sub\0.srt"));
     }
 }
