@@ -42,7 +42,8 @@ function buildPlayUri(url, title, roomCode) {
 function buildJoinUri(roomCode) {
   const cleanRoom = sanitizeRoomCode(roomCode);
   if (!cleanRoom) return null;
-  return `siderow://join?code=${encodeURIComponent(cleanRoom)}`;
+  const uri = `siderow://join?code=${encodeURIComponent(cleanRoom)}`;
+  return uri.length <= MAX_URI_LENGTH ? uri : null;
 }
 
 function setStatus(text) {
