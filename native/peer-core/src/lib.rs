@@ -10,6 +10,7 @@ pub mod engine;
 pub mod error;
 pub mod ffi;
 pub mod gate;
+pub mod handoff;
 pub mod invite;
 pub mod limits;
 pub mod names;
