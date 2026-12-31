@@ -147,7 +147,7 @@ internal sealed class LanRemoteServer : IDisposable
         }
     }
 
-    public static string BuildRemoteHtml(string token) => $$"""
+    public static string BuildRemoteHtml(string token) => $$$"""
         <!DOCTYPE html>
         <html lang="en">
         <head>
@@ -179,7 +179,7 @@ internal sealed class LanRemoteServer : IDisposable
           </div>
         </main>
         <script>
-        const tok = "{{token}}";
+        const tok = "{{{token}}}";
         function send(a){fetch('/cmd?action='+encodeURIComponent(a),{method:'POST',headers:{'X-SideRow-Token':tok}});}
         </script>
         </body>
