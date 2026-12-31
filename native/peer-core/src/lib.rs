@@ -23,3 +23,4 @@ pub mod sanitize;
 pub mod season;
 pub mod storage;
 pub mod swarm;
+pub mod voice;
