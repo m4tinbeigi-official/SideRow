@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "Esta versão não passou nas verificações do SideRow. Tente novamente mais tarde.",
     "tools.errorPair": "ffmpeg e ffprobe precisam ser da mesma versão.",
     "tools.errorFormats": "Falta a esta versão do FFmpeg suporte a MP4, MKV ou legendas.",
-    "tools.errorRun": "O SideRow não conseguiu executar o FFmpeg desta pasta."
+    "tools.errorRun": "O SideRow não conseguiu executar o FFmpeg desta pasta.",
+    "room.intermission": "Intervalo",
+    "room.intermissionResume": "Retomar agora",
+    "room.intermissionExtend": "+1 min",
+    "room.intermissionStarted": "Intervalo iniciado",
+    "commands.startIntermission": "Iniciar intervalo de 5 min",
+    "commands.cancelIntermission": "Cancelar intervalo"
   }
 }

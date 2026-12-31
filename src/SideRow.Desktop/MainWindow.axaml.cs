@@ -851,6 +851,7 @@ public partial class MainWindow : Window
         if(operations.Busy) return;
         TickChatOverlay();
         TickReadyCheck();
+        TickIntermission();
         RefreshStudio();
         if (transfer.State is "moving" or "paused") UpdateEarlyNotice();
         if(noticeUntil!=0 && TimelineSync.Now>=noticeUntil) {noticeUntil=0;Banner("");}

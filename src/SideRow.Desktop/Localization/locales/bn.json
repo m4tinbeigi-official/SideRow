@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "এই সংস্করণটি SideRow-এর যাচাইয়ে পাস করেনি। পরে আবার চেষ্টা করুন।",
     "tools.errorPair": "ffmpeg ও ffprobe একই সংস্করণের হতে হবে।",
     "tools.errorFormats": "FFmpeg-এর এই সংস্করণে MP4, MKV বা সাবটাইটেলের সমর্থন নেই।",
-    "tools.errorRun": "SideRow এই ফোল্ডার থেকে FFmpeg চালাতে পারেনি।"
+    "tools.errorRun": "SideRow এই ফোল্ডার থেকে FFmpeg চালাতে পারেনি।",
+    "room.intermission": "বিরতি",
+    "room.intermissionResume": "এখনই চালু করুন",
+    "room.intermissionExtend": "+1 মি",
+    "room.intermissionStarted": "বিরতি শুরু হয়েছে",
+    "commands.startIntermission": "5 মিনিটের বিরতি শুরু করুন",
+    "commands.cancelIntermission": "বিরতি বাতিল করুন"
   }
 }

@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "Cette version n’a pas passé les vérifications de SideRow. Réessayez plus tard.",
     "tools.errorPair": "ffmpeg et ffprobe doivent être de la même version.",
     "tools.errorFormats": "Il manque à cette version de FFmpeg la prise en charge du MP4, du MKV ou des sous-titres.",
-    "tools.errorRun": "SideRow n’a pas pu lancer FFmpeg depuis ce dossier."
+    "tools.errorRun": "SideRow n’a pas pu lancer FFmpeg depuis ce dossier.",
+    "room.intermission": "Entracte",
+    "room.intermissionResume": "Reprendre",
+    "room.intermissionExtend": "+1 min",
+    "room.intermissionStarted": "Entracte lancé",
+    "commands.startIntermission": "Lancer un entracte de 5 min",
+    "commands.cancelIntermission": "Annuler l'entracte"
   }
 }

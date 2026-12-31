@@ -1250,6 +1250,12 @@
     "tools.errorRelease": "ఈ వెర్షన్ SideRow తనిఖీలలో పాస్ కాలేదు. తర్వాత మళ్ళీ ప్రయత్నించండి.",
     "tools.errorPair": "ffmpeg, ffprobe ఒకే వెర్షన్ అయి ఉండాలి.",
     "tools.errorFormats": "ఈ FFmpeg వెర్షన్‌లో MP4, MKV లేదా సబ్‌టైటిల్స్‌కు మద్దతు లేదు.",
-    "tools.errorRun": "SideRow ఈ ఫోల్డర్ నుండి FFmpegను అమలు చేయలేకపోయింది."
+    "tools.errorRun": "SideRow ఈ ఫోల్డర్ నుండి FFmpegను అమలు చేయలేకపోయింది.",
+    "room.intermission": "విరామం",
+    "room.intermissionResume": "ఇప్పుడే కొనసాగించండి",
+    "room.intermissionExtend": "+1 ని",
+    "room.intermissionStarted": "విరామం ప్రారంభమైంది",
+    "commands.startIntermission": "5 నిమిషాల విరామం ప్రారంభించండి",
+    "commands.cancelIntermission": "విరామం రద్దు చేయండి"
   }
 }

@@ -382,6 +382,8 @@ public partial class MainWindow
         commands.Add((L["commands.toggleChatOverlay"],"",ToggleRoomChatOverlay));
         if(host && epoch != "" && guests.Count > 0)
             commands.Add((readyCheck.Active ? L["commands.cancelReadyCheck"] : L["commands.readyCheck"],"",()=> { if(readyCheck.Active) CancelReadyCheck(true); else StartReadyCheck(); }));
+        if(host && epoch != "")
+            commands.Add((intermission.Active ? L["commands.cancelIntermission"] : L["commands.startIntermission"],"",()=> { if(intermission.Active) CancelIntermission(true, resumeNow: true); else StartIntermission(); }));
         if(CanShareSubtitle)
         {
             commands.Add((L["commands.shareSubtitle"],"",()=>_ = ShareSubtitleAsync(pickFile: false)));
