@@ -21,3 +21,4 @@ pub mod router;
 pub mod sanitize;
 pub mod season;
 pub mod storage;
+pub mod swarm;
