@@ -21,6 +21,7 @@ public partial class MainWindow
     }
 
     private readonly ReactionRateLimiter reactionRateLimiter = new();
+    private readonly TimelineMarkerStore timelineMarkers = new();
     private readonly List<FloatingReaction> activeReactions = [];
     private readonly DispatcherTimer reactionTimer = new() { Interval = TimeSpan.FromMilliseconds(33) };
     private int reactionSeed;
@@ -79,6 +80,11 @@ public partial class MainWindow
         if (epoch != "" && peer != null)
             Send(new Frame("reaction", Hash: identity, At: DateTimeOffset.UtcNow.ToUnixTimeMilliseconds(), Emoji: emoji, Sender: senderName));
 
+        if (loaded && player.Time >= 0)
+        {
+            timelineMarkers.RecordReaction(player.Time);
+            SyncTimelineMarkers();
+        }
         SpawnFloatingReaction(emoji, senderName, isRemote: false);
     }
 
@@ -98,7 +104,34 @@ public partial class MainWindow
                 if (guestId != senderKey) Send(relay, guestId);
         }
 
+        if (loaded && player.Time >= 0)
+        {
+            timelineMarkers.RecordReaction(player.Time);
+            SyncTimelineMarkers();
+        }
         SpawnFloatingReaction(f.Emoji, senderName, isRemote: true);
+    }
+
+    private void SyncTimelineMarkers()
+    {
+        var markers = timelineMarkers.BuildMarkers();
+        Bar.Timeline.Markers = Hud.Timeline.Markers = MiniTimeline.Markers = markers;
+    }
+
+    private void PinCurrentMoment()
+    {
+        if (!loaded || player.Time < 0) return;
+        var time = Clock(player.Time, Duration >= 3600_000);
+        if (!timelineMarkers.PinMoment(player.Time, time)) return;
+        SyncTimelineMarkers();
+        Notice(Localization.Loc.Instance.Format("player.momentPinned", ("time", time)));
+    }
+
+    private void ClearTimelineMarkers()
+    {
+        timelineMarkers.Clear();
+        SyncTimelineMarkers();
+        Notice(T("player.markersCleared"));
     }
 
     private void SpawnFloatingReaction(string emoji, string senderName, bool isRemote)

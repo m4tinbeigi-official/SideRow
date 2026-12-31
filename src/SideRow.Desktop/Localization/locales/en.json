@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "The release did not pass SideRow's checks. Try again later.",
     "tools.errorPair": "ffmpeg and ffprobe must be the same version.",
     "tools.errorFormats": "This version of FFmpeg lacks support for MP4, MKV or subtitles.",
-    "tools.errorRun": "SideRow could not run FFmpeg from this folder."
+    "tools.errorRun": "SideRow could not run FFmpeg from this folder.",
+    "commands.pinMoment": "Pin moment on timeline",
+    "commands.clearMarkers": "Clear timeline markers",
+    "player.momentPinned": "Pinned moment at {time}",
+    "player.markersCleared": "Timeline markers cleared"
   }
 }

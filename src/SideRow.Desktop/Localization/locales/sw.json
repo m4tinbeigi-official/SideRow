@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "Toleo hili halikupita ukaguzi wa SideRow. Jaribu tena baadaye.",
     "tools.errorPair": "ffmpeg na ffprobe lazima ziwe za toleo moja.",
     "tools.errorFormats": "Toleo hili la FFmpeg halina uwezo wa kutumia MP4, MKV au manukuu.",
-    "tools.errorRun": "SideRow imeshindwa kuendesha FFmpeg kutoka kwenye folda hii."
+    "tools.errorRun": "SideRow imeshindwa kuendesha FFmpeg kutoka kwenye folda hii.",
+    "commands.pinMoment": "Bandika tukio kwenye ratiba",
+    "commands.clearMarkers": "Futa alama za ratiba",
+    "player.momentPinned": "Tukio limebandikwa saa {time}",
+    "player.markersCleared": "Alama za ratiba zimefutwa"
   }
 }

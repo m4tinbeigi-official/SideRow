@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "Hindi pumasa ang release na ito sa mga pagsusuri ng SideRow. Subukan ulit mamaya.",
     "tools.errorPair": "Dapat iisa ang bersyon ng ffmpeg at ffprobe.",
     "tools.errorFormats": "Kulang ang bersyong ito ng FFmpeg ng suporta sa MP4, MKV o subtitle.",
-    "tools.errorRun": "Hindi mapatakbo ng SideRow ang FFmpeg mula sa folder na ito."
+    "tools.errorRun": "Hindi mapatakbo ng SideRow ang FFmpeg mula sa folder na ito.",
+    "commands.pinMoment": "I-pin ang sandali sa timeline",
+    "commands.clearMarkers": "I-clear ang mga marker sa timeline",
+    "player.momentPinned": "Naka-pin ang sandali sa {time}",
+    "player.markersCleared": "Na-clear ang mga marker sa timeline"
   }
 }

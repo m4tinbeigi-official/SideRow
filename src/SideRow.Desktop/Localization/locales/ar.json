@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "لم يجتز هذا الإصدار فحوصات SideRow. حاول مرة أخرى لاحقًا.",
     "tools.errorPair": "يجب أن يكون ffmpeg و ffprobe من الإصدار نفسه.",
     "tools.errorFormats": "ينقص إصدار FFmpeg هذا دعم MP4 أو MKV أو الترجمة.",
-    "tools.errorRun": "تعذر على SideRow تشغيل FFmpeg من هذا المجلد."
+    "tools.errorRun": "تعذر على SideRow تشغيل FFmpeg من هذا المجلد.",
+    "commands.pinMoment": "تثبيت لحظة على الشريط الزمني",
+    "commands.clearMarkers": "مسح علامات الشريط الزمني",
+    "player.momentPinned": "تم تثبيت اللحظة عند {time}",
+    "player.markersCleared": "تم مسح علامات الشريط الزمني"
   }
 }
