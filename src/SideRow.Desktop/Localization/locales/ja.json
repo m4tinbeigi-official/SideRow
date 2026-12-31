@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "このリリースは SideRow の確認に合格しませんでした。後でもう一度お試しください。",
     "tools.errorPair": "ffmpeg と ffprobe は同じバージョンにしてください。",
     "tools.errorFormats": "このバージョンの FFmpeg は MP4、MKV、字幕のいずれかに対応していません。",
-    "tools.errorRun": "SideRow はこのフォルダの FFmpeg を実行できませんでした。"
+    "tools.errorRun": "SideRow はこのフォルダの FFmpeg を実行できませんでした。",
+    "commands.pinMoment": "タイムラインにこの場面をピン留め",
+    "commands.clearMarkers": "タイムラインのマーカーを消去",
+    "player.momentPinned": "{time} をピン留めしました",
+    "player.markersCleared": "タイムラインのマーカーを消去しました"
   }
 }

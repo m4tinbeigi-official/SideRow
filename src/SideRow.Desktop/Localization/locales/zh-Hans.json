@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "此版本未通过 SideRow 的检查。请稍后重试。",
     "tools.errorPair": "ffmpeg 和 ffprobe 必须是同一版本。",
     "tools.errorFormats": "此版本的 FFmpeg 不支持 MP4、MKV 或字幕。",
-    "tools.errorRun": "SideRow 无法运行此文件夹中的 FFmpeg。"
+    "tools.errorRun": "SideRow 无法运行此文件夹中的 FFmpeg。",
+    "commands.pinMoment": "在时间轴上固定此刻",
+    "commands.clearMarkers": "清除时间轴标记",
+    "player.momentPinned": "已在 {time} 固定此刻",
+    "player.markersCleared": "已清除时间轴标记"
   }
 }

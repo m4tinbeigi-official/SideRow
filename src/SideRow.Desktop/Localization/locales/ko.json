@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "이 릴리스는 SideRow의 검사를 통과하지 못했어요. 나중에 다시 시도하세요.",
     "tools.errorPair": "ffmpeg와 ffprobe의 버전이 같아야 해요.",
     "tools.errorFormats": "이 FFmpeg 버전은 MP4, MKV 또는 자막을 지원하지 않아요.",
-    "tools.errorRun": "SideRow가 이 폴더의 FFmpeg를 실행하지 못했어요."
+    "tools.errorRun": "SideRow가 이 폴더의 FFmpeg를 실행하지 못했어요.",
+    "commands.pinMoment": "타임라인에 순간 고정",
+    "commands.clearMarkers": "타임라인 마커 지우기",
+    "player.momentPinned": "{time} 순간을 고정했습니다",
+    "player.markersCleared": "타임라인 마커를 지웠습니다"
   }
 }

@@ -11,12 +11,15 @@ public sealed class SeekTrack : RangeBase
     private static readonly IBrush Track = Brush.Parse("#383838");
     private static readonly IBrush Accent = Brush.Parse("#E59A38");
     private static readonly IBrush Downloaded = Brush.Parse("#79736D");
+    private static readonly IBrush BurstMarker = Brush.Parse("#F0C88A");
+    private static readonly IBrush PinMarker = Brush.Parse("#4EBA7F");
     private static readonly Pen Notch = new(Brush.Parse("#ADA59B"), 1);
     private const double Inset = 4;
     private IPointer? _drag;
     private long _durationMs;
     private double _downloadFraction;
     private (long Time, string Name)[] _chapters = [];
+    private TimelineMarker[] _markers = [];
 
     static SeekTrack() => AffectsRender<SeekTrack>(ValueProperty, MinimumProperty, MaximumProperty, IsPointerOverProperty);
 
@@ -60,6 +63,16 @@ public sealed class SeekTrack : RangeBase
         }
     }
 
+    internal TimelineMarker[] Markers
+    {
+        get => _markers;
+        set
+        {
+            _markers = value ?? [];
+            InvalidateVisual();
+        }
+    }
+
     public override void Render(DrawingContext context)
     {
         var width = Bounds.Width - 2 * Inset;
@@ -83,6 +96,13 @@ public sealed class SeekTrack : RangeBase
                 if (chapter.Time < 0 || chapter.Time > DurationMs) continue;
                 var x = Inset + width * chapter.Time / DurationMs;
                 context.DrawLine(Notch, new Point(x, y - 3), new Point(x, y));
+            }
+            foreach (var marker in _markers)
+            {
+                if (marker.PositionMs < 0 || marker.PositionMs > DurationMs) continue;
+                var x = Inset + width * marker.PositionMs / DurationMs;
+                var brush = marker.Kind == TimelineMarkerKind.PinnedMoment ? PinMarker : BurstMarker;
+                context.DrawRectangle(brush, null, new Rect(x - 2, y - 3, 4, height + 6), 1, 1);
             }
         }
 

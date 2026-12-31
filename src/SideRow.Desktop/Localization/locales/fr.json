@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "Cette version n’a pas passé les vérifications de SideRow. Réessayez plus tard.",
     "tools.errorPair": "ffmpeg et ffprobe doivent être de la même version.",
     "tools.errorFormats": "Il manque à cette version de FFmpeg la prise en charge du MP4, du MKV ou des sous-titres.",
-    "tools.errorRun": "SideRow n’a pas pu lancer FFmpeg depuis ce dossier."
+    "tools.errorRun": "SideRow n’a pas pu lancer FFmpeg depuis ce dossier.",
+    "commands.pinMoment": "Épingler un moment sur la chronologie",
+    "commands.clearMarkers": "Effacer les marqueurs de la chronologie",
+    "player.momentPinned": "Moment épinglé à {time}",
+    "player.markersCleared": "Marqueurs de chronologie effacés"
   }
 }

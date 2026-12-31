@@ -49,6 +49,8 @@ public partial class MainWindow
         rateDue=0;
         videoDetails="";
         Bar.Timeline.Chapters=Hud.Timeline.Chapters=MiniTimeline.Chapters=[];
+        timelineMarkers.Clear();
+        Bar.Timeline.Markers=Hud.Timeline.Markers=MiniTimeline.Markers=[];
         parsedChapters=[];
         introChapter=null;
         SkipIntroButton.IsVisible=false;
@@ -357,6 +359,8 @@ public partial class MainWindow
             (L["commands.frameStep"],"E",Step),
             (L["commands.abLoop"],"L",Loop),
             (L["commands.saveSnapshot"],"Shift+S",Snapshot),
+            (L["commands.pinMoment"],"",PinCurrentMoment),
+            (L["commands.clearMarkers"],"",ClearTimelineMarkers),
             (L["commands.statsForNerds"],"I / Tab",ToggleStats),
             (L["commands.toggleTelemetry"],"Shift+I",ToggleTelemetryHud),
             (L["commands.cycleAspect"],"A",()=>CycleAspect(false)),

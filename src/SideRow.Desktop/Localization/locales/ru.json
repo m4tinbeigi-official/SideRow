@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "Эта версия не прошла проверку SideRow. Попробуйте позже.",
     "tools.errorPair": "ffmpeg и ffprobe должны быть одной версии.",
     "tools.errorFormats": "В этой версии FFmpeg нет поддержки MP4, MKV или субтитров.",
-    "tools.errorRun": "SideRow не удалось запустить FFmpeg из этой папки."
+    "tools.errorRun": "SideRow не удалось запустить FFmpeg из этой папки.",
+    "commands.pinMoment": "Закрепить момент на шкале времени",
+    "commands.clearMarkers": "Очистить маркеры на шкале времени",
+    "player.momentPinned": "Момент закреплён на {time}",
+    "player.markersCleared": "Маркеры шкалы времени очищены"
   }
 }

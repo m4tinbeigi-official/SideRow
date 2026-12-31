@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "ही आवृत्ती SideRow च्या तपासणीत उत्तीर्ण झाली नाही. नंतर पुन्हा प्रयत्न करा.",
     "tools.errorPair": "ffmpeg आणि ffprobe एकाच आवृत्तीचे असावेत.",
     "tools.errorFormats": "FFmpeg च्या या आवृत्तीत MP4, MKV किंवा सबटायटल्सचा सपोर्ट नाही.",
-    "tools.errorRun": "SideRow ला या फोल्डरमधून FFmpeg चालवता आले नाही."
+    "tools.errorRun": "SideRow ला या फोल्डरमधून FFmpeg चालवता आले नाही.",
+    "commands.pinMoment": "टाइमलाइनवर क्षण पिन करा",
+    "commands.clearMarkers": "टाइमलाइन मार्कर साफ करा",
+    "player.momentPinned": "{time} वर क्षण पिन केला",
+    "player.markersCleared": "टाइमलाइन मार्कर साफ केले"
   }
 }

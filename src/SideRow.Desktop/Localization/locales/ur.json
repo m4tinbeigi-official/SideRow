@@ -1250,6 +1250,10 @@
     "tools.errorRelease": "یہ ورژن SideRow کی جانچ میں پورا نہیں اترا۔ بعد میں دوبارہ کوشش کریں۔",
     "tools.errorPair": "ffmpeg اور ffprobe کا ورژن ایک ہی ہونا چاہیے۔",
     "tools.errorFormats": "FFmpeg کے اس ورژن میں MP4، MKV یا سب ٹائٹلز کی سہولت موجود نہیں۔",
-    "tools.errorRun": "SideRow اس فولڈر سے FFmpeg نہیں چلا سکا۔"
+    "tools.errorRun": "SideRow اس فولڈر سے FFmpeg نہیں چلا سکا۔",
+    "commands.pinMoment": "ٹائم لائن پر لمحہ پن کریں",
+    "commands.clearMarkers": "ٹائم لائن کے نشانات صاف کریں",
+    "player.momentPinned": "{time} پر لمحہ پن کیا گیا",
+    "player.markersCleared": "ٹائم لائن کے نشانات صاف کر دیے گئے"
   }
 }
